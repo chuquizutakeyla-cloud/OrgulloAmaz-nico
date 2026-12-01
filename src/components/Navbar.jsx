@@ -19,7 +19,7 @@ export default function Navbar() {
   return (
     <header className="navbar" role="banner">
       <a href="#inicio" className="logo">
-        <img src="/logo.jpg" alt="Orgullo Amazónico logo" className="logo-img" />
+        <img src="/logo.png" alt="Orgullo Amazónico logo" className="logo-img" />
         <span>Orgullo Amazónico</span>
       </a>
 
