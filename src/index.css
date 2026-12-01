@@ -1,0 +1,103 @@
+:root {
+  --verde-claro: #52B788;
+  --verde-vibrante: #2D6A4F;
+  --verde-oscuro: #1B4332;
+  --verde-menta: #D8F3DC;
+  --celeste-rio: #0096C7;
+  --celeste-claro: #90E0EF;
+  --celeste-suave: #EBF8FC;
+  --azul-profundo: #023E8A;
+  --azul-noche: #03045E;
+  --amarillo-sol: #FFB703;
+  --amarillo-dorado: #FB8500;
+  --coral-vivo: #E76F51;
+  --blanco: #FFFFFF;
+  --texto-oscuro: #102A43;
+  --texto-gris: #334E68;
+  --sombra-suave: 0 10px 25px rgba(2, 62, 138, 0.08);
+  --sombra-media: 0 15px 35px rgba(2, 62, 138, 0.14);
+  --sombra-fuerte: 0 20px 45px rgba(2, 62, 138, 0.22);
+  --borde-radio: 20px;
+  --font-principal: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+    font-family: var(--font-principal);
+    color: var(--texto-oscuro);
+    background-color: #F8FDFF;
+    line-height: 1.6;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background-color: #F8FDFF;
+  }
+
+  #root {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+
+      button {
+        font-family: inherit;
+        border: none;
+        cursor: pointer;
+      }
+
+
+        input,
+        select,
+        textarea {
+          font-family: inherit;
+        }
+
+
+
+          /* Animaciones globales */
+          @keyframes fadeIn {
+            from {
+              opacity: 0;
+              transform: translateY(12px);
+            }
+
+            to {
+              opacity: 1;
+              transform: translateY(0);
+            }
+          }
+
+
+            @keyframes pulseGlow {
+
+              0%,
+              100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(255, 183, 3, 0.4);
+              }
+
+              50% {
+                transform: scale(1.02);
+                box-shadow: 0 0 0 10px rgba(255, 183, 3, 0);
+              }
+            }
