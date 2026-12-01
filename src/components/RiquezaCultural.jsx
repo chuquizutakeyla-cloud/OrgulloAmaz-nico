@@ -59,22 +59,18 @@ export default function RiquezaCultural() {
               className={`btn-sonido ${ritmoActivo ? 'activo' : ''}`}
               onClick={toggleRitmoBombo}
             >
-              <span>🥁</span>
               <span>{ritmoActivo ? 'Detener Pandilla' : 'Ritmo de Bombo Baile'}</span>
             </button>
             <button className="btn-sonido" onClick={reproducirGolpeBombo}>
-              <span>💥</span>
               <span>Golpe Seco de Bombo</span>
             </button>
             <button className="btn-sonido" onClick={reproducirQuenaMelodia}>
-              <span>🎶</span>
               <span>Melodía de Quena</span>
             </button>
             <button
               className={`btn-sonido ${lluviaActiva ? 'activo' : ''}`}
               onClick={toggleLluvia}
             >
-              <span>🌧️</span>
               <span>{lluviaActiva ? 'Pausar Lluvia' : 'Lluvia en la Selva'}</span>
             </button>
           </div>
@@ -106,7 +102,7 @@ export default function RiquezaCultural() {
                 <div className="cultura-elementos-grid">
                   {dataActual.elementos.map((item, idx) => (
                     <div key={idx} className="elemento-card">
-                      <strong>✨ {item.nombre}</strong>
+                      <strong>{item.nombre}</strong>
                       <p>{item.detalle}</p>
                     </div>
                   ))}
@@ -114,11 +110,11 @@ export default function RiquezaCultural() {
               </div>
 
               <div className="cultura-visual-card">
-                <div className="visual-icon" aria-hidden="true">
-                  {dataActual.iconoVisual}
-                </div>
-                <p className="visual-quote">{dataActual.frase}</p>
-                <div className="visual-badge">100% Loreto</div>
+                <img
+                  src={dataActual.imagen}
+                  alt={dataActual.imagenAlt}
+                  className="cultura-imagen"
+                />
               </div>
             </div>
           </div>

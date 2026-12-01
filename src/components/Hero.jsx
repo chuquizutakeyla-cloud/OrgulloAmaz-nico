@@ -3,7 +3,7 @@ export default function Hero() {
     <section id="inicio" className="hero" aria-labelledby="hero-title">
       <div className="hero-card">
         <div className="hero-pill">
-          <span aria-hidden="true">🌿</span> Loreto • Amazonía Viva
+          Loreto • Amazonía Viva
         </div>
         <h1 id="hero-title">¡Nuestras raíces brillan como el río y la selva!</h1>
         <p>
@@ -13,13 +13,13 @@ export default function Hero() {
         </p>
         <div className="hero-actions">
           <a href="#quiz" className="btn-cta-primario">
-            🎯 Participa en el Quiz de Identidad
+            Participa en el Quiz de Identidad
           </a>
           <a href="#problematica" className="btn-cta-secundario">
-            📖 Conoce los Casos Reales
+            Conoce los Casos Reales
           </a>
           <a href="#glosario" className="btn-cta-terciario">
-            🗣️ Habla Loretano
+            Habla Loretano
           </a>
         </div>
       </div>

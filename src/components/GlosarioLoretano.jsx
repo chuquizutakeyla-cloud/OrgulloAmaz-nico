@@ -17,7 +17,7 @@ export default function GlosarioLoretano() {
       <div className="contenedor-ancho">
         <div className="seccion-header">
           <span className="etiqueta-seccion">Habla con Orgullo</span>
-          <h2 id="glosario-title">🗣️ Diccionario del Habla y Saberes de Loreto</h2>
+          <h2 id="glosario-title">Diccionario del Habla y Saberes de Loreto</h2>
           <p>
             Nuestro dejo y nuestras expresiones no son "errores": son el resultado del encuentro
             musical entre el castellano y las lenguas originarias amazónicas.
@@ -28,7 +28,6 @@ export default function GlosarioLoretano() {
         {/* Buscador Interactivo */}
         <div className="buscador-glosario-box">
           <div className="input-buscador-wrapper">
-            <span className="lupa-icon" aria-hidden="true">🔍</span>
             <input
               type="text"
               placeholder="Busca una palabra (ej. huambrillo, changar, humisha, avispa)..."
@@ -59,7 +58,7 @@ export default function GlosarioLoretano() {
                   onClick={reproducirQuenaMelodia}
                   title="Tocar acorde tradicional"
                 >
-                  🎶
+                  Escuchar
                 </button>
                 <span className="tag-tipo">{item.tipo}</span>
               </div>
@@ -72,7 +71,6 @@ export default function GlosarioLoretano() {
                 <span className="comillas">”</span>
               </div>
               <div className="palabra-valor">
-                <span aria-hidden="true">💚</span>
                 <small>{item.valor}</small>
               </div>
             </div>

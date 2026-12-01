@@ -46,7 +46,7 @@ export default function Quiz() {
       <div className="contenedor-ancho">
         <div className="seccion-header">
           <span className="etiqueta-seccion">Quiz Interactivo de Identidad</span>
-          <h2 id="quiz-title">🎯 ¿Qué tanto defiendes y valoras tu cultura?</h2>
+          <h2 id="quiz-title">¿Qué tanto defiendes y valoras tu cultura?</h2>
           <p>
             Enfrenta situaciones reales sobre cómo reaccionar frente a la discriminación,
             la burla hacia el acento y la revitalización de nuestras lenguas originarias.
@@ -115,14 +115,13 @@ export default function Quiz() {
               <div className="quiz-acciones">
                 {yaRespondio && (
                   <button className="btn-siguiente-quiz" onClick={siguiente}>
-                    {indice + 1 < PREGUNTAS_QUIZ.length ? 'Siguiente Pregunta →' : 'Ver Mi Resultado 🏆'}
+                    {indice + 1 < PREGUNTAS_QUIZ.length ? 'Siguiente Pregunta →' : 'Ver Mi Resultado'}
                   </button>
                 )}
               </div>
             </>
           ) : (
             <div className="quiz-completado">
-              <div className="trofeo" aria-hidden="true">🏆🌿</div>
               <h3>¡Excelente Desempeño Cultural!</h3>
               <p className="puntaje-final">
                 Obtuviste <strong>{puntaje}</strong> de <strong>{PREGUNTAS_QUIZ.length}</strong> puntos
@@ -130,20 +129,20 @@ export default function Quiz() {
               <div className="mensaje-resultado">
                 {puntaje === PREGUNTAS_QUIZ.length ? (
                   <p>
-                    🌟 <strong>¡Orgullo Loretano de Oro!</strong> Tienes una conciencia cultural
+                    <strong>¡Orgullo Loretano de Oro!</strong> Tienes una conciencia cultural
                     impecable. Sabes que valorar nuestro acento, nuestras lenguas Kukama e Ikitu y
                     nuestras danzas es el camino para un Loreto sin discriminación.
                   </p>
                 ) : (
                   <p>
-                    🌱 <strong>¡Buen aprendizaje!</strong> Cada pregunta es una oportunidad para
+                    <strong>¡Buen aprendizaje!</strong> Cada pregunta es una oportunidad para
                     comprender por qué no debemos permitir que el "qué dirán" o las burlas apaguen la
                     música y la vestimenta de nuestros abuelos.
                   </p>
                 )}
               </div>
               <button className="btn-cta-primario" onClick={reiniciar}>
-                🔄 Volver a Intentar
+                Volver a Intentar
               </button>
             </div>
           )}

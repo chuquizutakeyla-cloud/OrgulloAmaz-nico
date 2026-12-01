@@ -78,7 +78,7 @@ export default function AlzaTuVoz() {
     if (!nombre.trim()) {
       setAlerta({
         tipo: 'error',
-        texto: '⚠️ Por favor, ingresa tu nombre o apodo para registrar tu compromiso.',
+        texto: 'Por favor, ingresa tu nombre o apodo para registrar tu compromiso.',
       });
       return;
     }
@@ -96,7 +96,7 @@ export default function AlzaTuVoz() {
     setCredencialGenerada(true);
     setAlerta({
       tipo: 'exito',
-      texto: `🎉 ¡Gracias, ${nombre.trim()}! Tu compromiso desde ${distrito} fortalece la identidad amazónica en todo Loreto. Tu credencial oficial ha sido emitida.`,
+      texto: `¡Gracias, ${nombre.trim()}! Tu compromiso desde ${distrito} fortalece la identidad amazónica en todo Loreto. Tu credencial oficial ha sido emitida.`,
     });
 
     reproducirGolpeBombo();
@@ -119,7 +119,7 @@ export default function AlzaTuVoz() {
             Pacto de Identidad Ciudadana
           </span>
           <h2 id="voz-title" style={{ color: 'var(--blanco)' }}>
-            📢 ¡Alza tu voz por nuestra cultura!
+            ¡Alza tu voz por nuestra cultura!
           </h2>
           <p style={{ color: 'var(--celeste-suave)' }}>
             Súmate al movimiento estudiantil contra la discriminación cultural en Loreto.
@@ -213,7 +213,7 @@ export default function AlzaTuVoz() {
               </div>
 
               <button type="submit" className="btn-enviar-voz">
-                ✊ ¡Sí, alzo mi voz por mi cultura!
+                ¡Sí, alzo mi voz por mi cultura!
               </button>
 
               {alerta && (
@@ -227,25 +227,27 @@ export default function AlzaTuVoz() {
             <div className="credencial-preview-wrapper">
               <div className={`credencial-tarjeta ${credencialGenerada ? 'emitida' : ''}`}>
                 <div className="credencial-top">
-                  <div className="credencial-logo">🌿 REGION LORETO</div>
+                  <div className="credencial-logo">REGIÓN LORETO</div>
                   <div className="credencial-badge">
                     {credencialGenerada ? 'EMITIDA Y ACTIVA' : 'OFICIAL 2026'}
                   </div>
                 </div>
                 <div className="credencial-body">
-                  <div className="credencial-avatar">🪶</div>
+                  <div className="credencial-avatar">
+                    {(nombre.trim() || 'OA').slice(0, 2).toUpperCase()}
+                  </div>
                   <div className="credencial-datos">
                     <span className="credencial-label">DEFENSOR/A CULTURAL:</span>
                     <strong className="credencial-nombre">
                       {nombre.trim() || 'Tu Nombre Aquí'}
                     </strong>
-                    <span className="credencial-distrito">📍 {distrito}</span>
+                    <span className="credencial-distrito">{distrito}</span>
                   </div>
                 </div>
                 <div className="credencial-footer">
                   <span>Pacto contra la Discriminación • Orgullo Amazónico</span>
                   <div className="sello-dorado">
-                    {credencialGenerada ? '✓ VERIFICADO' : '✓ SELLADO'}
+                    {credencialGenerada ? 'VERIFICADO' : 'SELLADO'}
                   </div>
                 </div>
               </div>
@@ -254,7 +256,7 @@ export default function AlzaTuVoz() {
 
           {/* Muro de Voces */}
           <div className="muro-voces-panel">
-            <h3>🤝 Muro de Voces Loretanas</h3>
+            <h3>Muro de Voces Loretanas</h3>
             <p className="sub-muro">
               {voces.length} personas han dejado su testimonio de amor por nuestras raíces.
             </p>
@@ -273,7 +275,7 @@ export default function AlzaTuVoz() {
                       onClick={() => handleLike(v.id)}
                       title="Dar me enorgullece"
                     >
-                      🌿 Me llena de orgullo ({v.likes})
+                      Me llena de orgullo ({v.likes})
                     </button>
                     <span className="fecha-voz">{v.fecha}</span>
                   </div>

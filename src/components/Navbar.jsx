@@ -29,7 +29,6 @@ export default function Navbar() {
         onClick={toggleAudioAmbiente}
         title={audioActivo ? 'Detener sonido de lluvia' : 'Escuchar lluvia en la selva (Web Audio)'}
       >
-        <span>{audioActivo ? '🌧️' : '🔊'}</span>
         <span className="texto-sonido">{audioActivo ? 'Lluvia activa' : 'Sonido Selva'}</span>
       </button>
 

@@ -3,10 +3,10 @@
 // =========================================================
 
 export const ESTADISTICAS_LORETO = [
-  { id: 1, valor: '32+', titulo: 'Pueblos Originarios', desc: 'Etnias vivas en nuestra Amazonía', icono: '👥' },
-  { id: 2, valor: '28+', titulo: 'Lenguas Ancestrales', desc: 'Idiomas con sabiduría milenaria', icono: '🗣️' },
-  { id: 3, valor: '8', titulo: 'Provincias Unidas', desc: 'Maynas, Alto Amazonas, Loreto, Requena, Ucayali, Mariscal Ramón Castilla, Requena y Datem del Marañón', icono: '🌊' },
-  { id: 4, valor: '100%', titulo: 'Orgullo por lo Nuestro', desc: 'Cero vergüenza por nuestras raíces', icono: '✨' },
+  { id: 1, valor: '32+', titulo: 'Pueblos Originarios', desc: 'Etnias vivas en nuestra Amazonía' },
+  { id: 2, valor: '28+', titulo: 'Lenguas Ancestrales', desc: 'Idiomas con sabiduría milenaria' },
+  { id: 3, valor: '8', titulo: 'Provincias Unidas', desc: 'Maynas, Alto Amazonas, Loreto, Requena, Ucayali, Mariscal Ramón Castilla, Putumayo y Datem del Marañón' },
+  { id: 4, valor: '100%', titulo: 'Orgullo por lo Nuestro', desc: 'Cero vergüenza por nuestras raíces' },
 ];
 
 export const CASOS_REALES = [
@@ -17,7 +17,6 @@ export const CASOS_REALES = [
     tagClase: 'tag-critico',
     titulo: 'El rescate urgente del Kukama Kukamiria',
     lugar: 'Nauta • Río Marañón',
-    icono: '🗣️',
     resumen: 'Sabias y jóvenes se unen para evitar que su lengua materna sea silenciada por el prejuicio escolar.',
     descripcion:
       'Durante décadas, en las escuelas ribereñas se castigaba a los niños que hablaban Kukama diciéndoles que "así no progresarían". Los abuelos dejaron de enseñarlo a sus hijos por protegerlos de la discriminación. Hoy, en Nauta, un grupo de maestras y jóvenes revirtieron esta historia creando escuelas vivas de hip-hop y programas de radio en Kukama para que los niños canten su idioma con la cabeza en alto.',
@@ -33,7 +32,6 @@ export const CASOS_REALES = [
     tagClase: 'tag-critico',
     titulo: 'La resistencia heroica del pueblo Ikitu',
     lugar: 'San Antonio de Pintuyacu • Río Nanay',
-    icono: '🌱',
     resumen: 'El idioma que dio nombre a Iquitos llegó a tener solo 25 hablantes y hoy revive.',
     descripcion:
       'Aunque la capital regional lleva con orgullo el nombre de Iquitos, la lengua Ikitu estuvo a punto de extinguirse con menos de 25 ancianos hablantes en San Antonio de Pintuyacu. Con apoyo de lingüistas y jóvenes que decidieron romper el miedo al qué dirán citadino, fundaron escuelas de inmersión donde los niños aprenden a nombrar los peces, las plantas y los cantos en Ikitu.',
@@ -49,7 +47,6 @@ export const CASOS_REALES = [
     tagClase: 'tag-social',
     titulo: 'Vergüenza del dejo y de los apellidos amazónicos',
     lugar: 'Iquitos Urbano y Migración a la Costa',
-    icono: '😔',
     resumen: 'Jóvenes que modifican su hablar o esconden su apellido para no ser blanco de burlas.',
     descripcion:
       'En academias, universidades y centros laborales, muchos jóvenes loretanos apagan su entonación cálida o intentan ocultar apellidos como Murayari, Ahuanari, Yumbato, Curitima, Canayo o Manihuari. El temor a ser tildados despectivamente de "chunchos", "salvajes" o de "hablar cantando" genera una dolorosa renuncia forzada a la identidad propia.',
@@ -65,7 +62,6 @@ export const CASOS_REALES = [
     tagClase: 'tag-critico',
     titulo: 'Maltrato a comunidades en postas y oficinas',
     lugar: 'Iquitos, Requena y Yurimaguas',
-    icono: '🏛️',
     resumen: 'Pobladores indígenas que viajan días en bote sufren demoras y miradas de desprecio.',
     descripcion:
       'Familias que bajan desde cuencas lejanas (como el río Ucayali, Pastaza o Tigre) llegan a hospitales y entidades públicas buscando atención médica o trámites de identidad. Al llevar su vestimenta tradicional o dudar frente a formularios en español técnico, reciben con frecuencia tratos indiferentes, burlas entre empleados o demoras injustificadas.',
@@ -81,7 +77,6 @@ export const CASOS_REALES = [
     tagClase: 'tag-social',
     titulo: 'Ropa típica y música guardadas por el "qué dirán"',
     lugar: 'Toda la región Loreto',
-    icono: '👘',
     resumen: 'Jóvenes que dejan la pandilla y el bombo baile por temor a parecer "anticuados".',
     descripcion:
       'Cada vez en más celebraciones patronales y juveniles se relega la pandilla loretana, el bombo baile y los trajes de fibras naturales por imitar modas extranjeras. Muchos jóvenes confiesan que les gustaría vestir accesorios de chambira o bailar huayruros, pero temen que sus amigos los llamen "pueblerinos" o "chacareros".',
@@ -95,7 +90,7 @@ export const CASOS_REALES = [
 export const RIQUEZA_CULTURAL = [
   {
     id: 'musica',
-    nombre: '🎵 Música y Danzas',
+    nombre: 'Música y Danzas',
     titulo: 'El Latido Comunitario del Bombo y la Quena',
     descripcion:
       'Nuestras danzas amazónicas expresan gratitud a los seres del agua y del monte, y celebran la alegría de vivir en comunidad sin distinciones.',
@@ -105,12 +100,12 @@ export const RIQUEZA_CULTURAL = [
       { nombre: 'Danza de la Anaconda', detalle: 'Homenaje ceremonial a la serpiente cósmica protectora de los ríos y de los recursos de la selva.' },
       { nombre: 'Ícaros Ancestrales', detalle: 'Melodías vocales sagradas de sanación, transmitidas por maestros curanderos para armonizar la energía.' },
     ],
-    iconoVisual: '🥁',
-    frase: '«Cuando suena el bombo baile en Loreto, ningún pie se queda quieto y el río parece danzar con nosotros.»',
+    imagen: '/cultura-musica.jpg',
+    imagenAlt: 'Música ancestral amazónica con shikiri y okosho',
   },
   {
     id: 'arte',
-    nombre: '🎨 Vestimenta y Arte',
+    nombre: 'Vestimenta y Arte',
     titulo: 'Sabiduría Cósmica en Fibras y Tintes Naturales',
     descripcion:
       'La indumentaria tradicional de Loreto no es un disfraz folclórico: es un libro abierto donde cada dibujo representa una historia espiritual.',
@@ -120,12 +115,12 @@ export const RIQUEZA_CULTURAL = [
       { nombre: 'Geometría Sagrada Kené', detalle: 'Patrones ancestrales inspirados en la piel de la anaconda y en las visiones de plantas maestras que trazan caminos de energía.' },
       { nombre: 'Tintes Vegetales', detalle: 'Colores puros extraídos de la naturaleza: negro del huito, rojo encendido del achiote y amarillos de cortezas.' },
     ],
-    iconoVisual: '🧵',
-    frase: '«Cada trazo en nuestra ropa típica es una palabra que nuestros ancestros dejaron escrita para que no olvidemos quiénes somos.»',
+    imagen: '/cultura-vestimenta.jpg',
+    imagenAlt: 'Danzantes con vestimenta tradicional amazónica',
   },
   {
     id: 'lenguas',
-    nombre: '🗣️ Lenguas y Saberes',
+    nombre: 'Lenguas y Saberes',
     titulo: 'El Eco Milenario de Nuestras Cuencas',
     descripcion:
       'En Loreto conviven más de 28 lenguas indígenas y una variedad de castellano amazónico rica en metáforas, calidez y sabiduría botánica.',
@@ -135,8 +130,8 @@ export const RIQUEZA_CULTURAL = [
       { nombre: 'Mitología y Cuidado Ecológico', detalle: 'Historias del Chullachaqui, la Sirena y la Yacumama que enseñan a no sobreexplotar la fauna ni la pesca.' },
       { nombre: 'Nuestro Habla Dulce', detalle: 'Modismos llenos de ternura y expresividad: "¡gua!", "diablo", "huambrillo", "churito" y "agüita de coco".' },
     ],
-    iconoVisual: '🌿',
-    frase: '«Una lengua que muere es una biblioteca entera de medicina, leyendas y poesía amazónica que desaparece del mundo.»',
+    imagen: '/cultura-lenguas.jpg',
+    imagenAlt: 'Mapa de lenguas andinas y amazónicas del Perú',
   },
 ];
 
@@ -201,7 +196,7 @@ export const EMOCIONES_DATA = [
     label: '¡Muy orgulloso/a!',
     titulo: '¡Tu orgullo enciende el corazón de nuestra Amazonía!',
     mensaje: 'Es inspirador que ames la tierra donde naciste. Tu seguridad ayuda a que otros jóvenes pierdan el miedo al qué dirán. Sigue bailando nuestra pandilla y defendiendo nuestra historia.',
-    reto: '💡 Reto del día: Comparte hoy en tus redes o con un amigo una palabra o dato curioso de Loreto con el hashtag #OrgulloAmazonico.',
+    reto: 'Reto del día: Comparte hoy en tus redes o con un amigo una palabra o dato curioso de Loreto con el hashtag #OrgulloAmazonico.',
     frase: '«La selva florece cuando sus hijos la llevan en el pecho con orgullo.»',
   },
   {
@@ -210,7 +205,7 @@ export const EMOCIONES_DATA = [
     label: 'Con timidez o vergüenza',
     titulo: 'No estás solo/a: desaprender el miedo al rechazo toma tiempo',
     mensaje: 'A veces la presión social nos hace pensar que lo de afuera es "superior". Pero tu acento dulce, tus rasgos y tu tierra encierran la fuerza del río más caudaloso del mundo. No apagues tu luz por nadie.',
-    reto: '💡 Reto del día: Pronuncia hoy tus palabras loretanas naturales en una conversación sin disculparte.',
+    reto: 'Reto del día: Pronuncia hoy tus palabras loretanas naturales en una conversación sin disculparte.',
     frase: '«Nadie puede hacerte sentir inferior sin tu consentimiento.»',
   },
   {
@@ -219,7 +214,7 @@ export const EMOCIONES_DATA = [
     label: 'Dolido/a por las burlas',
     titulo: 'Tu dolor es real, pero tu dignidad es inquebrantable',
     mensaje: 'Si alguien se burló de tu origen, recuerda que quien discrimina lo hace desde su propia ignorancia. El problema jamás ha sido tu cultura ni de dónde vienes. Tienes una comunidad entera que te abraza y respalda.',
-    reto: '💡 Reto del día: Escucha una canción amazónica tradicional o de cumbia loretana y siente la fuerza que late en tus venas.',
+    reto: 'Reto del día: Escucha una canción amazónica tradicional o de cumbia loretana y siente la fuerza que late en tus venas.',
     frase: '«Nuestras raíces son más profundas que las burlas pasajeras.»',
   },
   {
@@ -228,7 +223,7 @@ export const EMOCIONES_DATA = [
     label: 'Con ganas de aprender y defender',
     titulo: '¡Esa es la valentía que Loreto necesita hoy!',
     mensaje: 'La cultura no se defiende con discursos lejanos, sino conociéndola, investigando el Kukama, el Ikitu, nuestras plantas y la historia de nuestros pueblos. Tu curiosidad es el escudo protector de nuestra Amazonía.',
-    reto: '💡 Reto del día: Pregúntale a un abuelo o familiar mayor sobre el significado de un apellido o costumbre antigua.',
+    reto: 'Reto del día: Pregúntale a un abuelo o familiar mayor sobre el significado de un apellido o costumbre antigua.',
     frase: '«Un joven que conoce sus raíces es un pueblo que jamás será sometido.»',
   },
 ];

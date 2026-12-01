@@ -11,7 +11,7 @@ export default function EstadoAnimo() {
       <div className="contenedor-ancho">
         <div className="seccion-header">
           <span className="etiqueta-seccion">Sintonía Emocional y Apoyo</span>
-          <h2 id="animo-title">💭 ¿Cómo te sientes hoy respecto a tu identidad?</h2>
+          <h2 id="animo-title">¿Cómo te sientes hoy respecto a tu identidad?</h2>
           <p>
             Reconocer nuestras emociones es el primer paso para sanar el miedo a las burlas y
             reafirmar la dignidad de nuestras raíces. Elige tu estado de ánimo:
@@ -44,7 +44,7 @@ export default function EstadoAnimo() {
             </blockquote>
 
             <div className="animo-reto-caja">
-              <strong>🎯 {activa.reto}</strong>
+              <strong>{activa.reto}</strong>
             </div>
           </div>
         )}

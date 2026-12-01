@@ -34,25 +34,25 @@ export default function Problematica() {
             className={`btn-filtro ${filtro === 'lenguas' ? 'activo' : ''}`}
             onClick={() => setFiltro('lenguas')}
           >
-            🗣️ Lenguas (Kukama / Ikitu)
+            Lenguas (Kukama / Ikitu)
           </button>
           <button
             className={`btn-filtro ${filtro === 'acento' ? 'activo' : ''}`}
             onClick={() => setFiltro('acento')}
           >
-            😔 Acento y Apellidos
+            Acento y Apellidos
           </button>
           <button
             className={`btn-filtro ${filtro === 'servicios' ? 'activo' : ''}`}
             onClick={() => setFiltro('servicios')}
           >
-            🏛️ Servicios Públicos
+            Servicios Públicos
           </button>
           <button
             className={`btn-filtro ${filtro === 'costumbres' ? 'activo' : ''}`}
             onClick={() => setFiltro('costumbres')}
           >
-            👘 Ropa y Danzas Guardadas
+            Ropa y Danzas Guardadas
           </button>
         </div>
 
@@ -65,9 +65,7 @@ export default function Problematica() {
                 <span className="card-caso-lugar">{caso.lugar}</span>
               </div>
 
-              <h3>
-                <span aria-hidden="true">{caso.icono}</span> {caso.titulo}
-              </h3>
+              <h3>{caso.titulo}</h3>
 
               <p className="descripcion">{caso.descripcion}</p>
 
@@ -77,7 +75,7 @@ export default function Problematica() {
               </div>
 
               <div className="accion-propuesta">
-                <strong>💡 Qué podemos hacer:</strong>
+                <strong>Qué podemos hacer:</strong>
                 <span> {caso.accion}</span>
               </div>
             </article>

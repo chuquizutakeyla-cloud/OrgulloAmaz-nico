@@ -3,7 +3,7 @@ export default function Footer() {
     <footer className="footer" role="contentinfo">
       <div className="footer-contenido">
         <div className="footer-brand">
-          <h4>🌿🌊 Orgullo Amazónico</h4>
+          <h4>Orgullo Amazónico</h4>
           <p>
             Plataforma interactiva estudiantil de Loreto, Perú. Creada para revalorar nuestras raíces,
             defender las lenguas originarias Kukama e Ikitu, rescatar nuestras danzas y vestimentas,
